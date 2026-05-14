@@ -341,4 +341,5 @@ This project template can be adapted for:
 This project is licensed under the MIT License - see below:
 #   F i n a n c i a l _ O p e r a t i o n s _ A n a l y t i c s _ P r o j e c t  
  #   F i n a n c i a l _ O p e r a t i o n s _ A n a l y t i c s _ P r o j e c t  
+ #   F i n a n c i a l _ O p e r a t i o n s _ A n a l y t i c s _ P r o j e c t  
  
